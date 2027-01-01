@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>नाशिक पाणी संवर्धन ईमेल मोहीम | नागरिक निवेदन</title>
+    <meta
+      name="description"
+      content="पाणी टंचाई व दुष्काळाच्या पार्श्वभूमीवर नाशिकमधील पाण्याचा अपव्यय व जलवाहिन्यांची गळती रोखण्यासाठी विभागीय आयुक्तांना ईमेल पाठवण्याची नागरिक मोहीम."
+    />
+    <meta property="og:title" content="नाशिक पाणी संवर्धन ईमेल मोहीम | नागरिक निवेदन" />
+    <meta
+      property="og:description"
+      content="पाणी टंचाई व दुष्काळाच्या पार्श्वभूमीवर नाशिकमधील पाण्याचा अपव्यय व जलवाहिन्यांची गळती रोखण्यासाठी विभागीय आयुक्तांना ईमेल पाठवा."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-display: "Tiro Devanagari Marathi", "Noto Sans Devanagari", Georgia, serif;
+        --font-sans: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+        --color-paper: #ffffff;
+        --color-canvas: #f7f4ee;
+        --color-input-bg: #fbf9f5;
+        --color-ink: #1c1917;
+        --color-ink-body: #292524;
+        --color-ink-muted: #57534e;
+        --color-ink-soft: #78716c;
+        --color-ink-faint: #a8a29e;
+        --color-rule: #e2dbd0;
+        --color-rule-strong: #d6cebe;
+        --color-rule-input: #cfc6b6;
+        --color-lapis: #1b3b6f;
+        --color-lapis-hover: #142d54;
+        --color-error: #991b1b;
+        --color-success: #14532d;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-family: var(--font-sans);
+        background-color: var(--color-canvas);
+        color: var(--color-ink);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: var(--color-canvas);
+        color: var(--color-ink);
+      }
+
+      h1, p, ol, ul, dl, dt, dd {
+        margin: 0;
+        padding: 0;
+      }
+
+      ol, ul {
+        list-style: none;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 56rem;
+        margin-inline: auto;
+        padding-inline: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          padding-inline: 1.5rem;
+        }
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background-color: rgba(247, 244, 238, 0.95);
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        border-bottom: 1px solid var(--color-rule);
+      }
+
+      .header-inner {
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        font-family: var(--font-display);
+        font-size: 17px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--color-ink);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 190px;
+      }
+
+      .brand:focus-visible {
+        outline: 2px solid var(--color-lapis);
+        outline-offset: 2px;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        background-color: var(--color-lapis);
+        color: #ffffff;
+        border: none;
+        font-family: var(--font-sans);
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--color-lapis-hover);
+      }
+
+      .btn-primary:focus-visible {
+        outline: 2px solid var(--color-lapis);
+        outline-offset: 2px;
+      }
+
+      .btn-top {
+        min-height: 40px;
+        padding: 0.5rem 0.875rem;
+        font-size: 13.5px;
+      }
+
+      .btn-submit {
+        min-height: 48px;
+        padding: 0.75rem 1.75rem;
+        font-size: 15.5px;
+        gap: 0.6rem;
+        letter-spacing: -0.01em;
+      }
+
+      .label-desktop { display: none; }
+      .label-mobile { display: inline; }
+
+      @media (min-width: 640px) {
+        .brand { font-size: 18px; max-width: none; }
+        .btn-top { padding: 0.5rem 1rem; font-size: 14px; }
+        .label-desktop { display: inline; }
+        .label-mobile { display: none; }
+      }
+
+      main {
+        flex: 1;
+        padding-top: 2.5rem;
+        padding-bottom: 4rem;
+      }
+
+      @media (min-width: 640px) {
+        main {
+          padding-top: 3.5rem;
+          padding-bottom: 6rem;
+        }
+      }
+
+      .hero {
+        padding-bottom: 2.25rem;
+        border-bottom: 1px solid var(--color-rule-strong);
+      }
+
+      @media (min-width: 640px) {
+        .hero { padding-bottom: 2.75rem; }
+      }
+
+      .hero h1 {
+        font-family: var(--font-display);
+        font-size: clamp(1.75rem, 3.6vw, 2.65rem);
+        font-weight: 400;
+        line-height: 1.32;
+        color: var(--color-ink);
+        max-width: 48rem;
+        text-wrap: balance;
+      }
+
+      .hero p {
+        margin-top: 1rem;
+        font-size: 15.5px;
+        line-height: 1.75;
+        color: var(--color-ink-muted);
+        max-width: 42rem;
+      }
+
+      @media (min-width: 640px) {
+        .hero p { font-size: 16px; }
+      }
+
+      .recipients {
+        padding-block: 1.75rem;
+        border-bottom: 1px solid var(--color-rule-strong);
+      }
+
+      @media (min-width: 640px) {
+        .recipients { padding-block: 2rem; }
+      }
+
+      .meta-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+        font-size: 14.5px;
+      }
+
+      .meta-row + .meta-row {
+        border-top: 1px solid var(--color-rule);
+        padding-top: 1rem;
+        margin-top: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .meta-row {
+          grid-template-columns: 120px 1fr;
+          gap: 1rem;
+          font-size: 15px;
+          align-items: start;
+        }
+      }
+
+      .meta-row dt {
+        font-weight: 600;
+        color: var(--color-ink);
+        padding-top: 0.1rem;
+      }
+
+      .meta-row dt span {
+        font-weight: 400;
+        color: var(--color-ink-muted);
+      }
+
+      .meta-row dd {
+        color: var(--color-ink-body);
+        line-height: 1.7;
+      }
+
+      .email-list-to { word-break: break-all; }
+      .email-list-to strong { font-weight: 500; }
+
+      .email-list-cc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.5rem;
+        line-height: 1.75;
+      }
+
+      .email-list-cc span { word-break: break-all; }
+
+      @media (min-width: 640px) {
+        .email-list-to { word-break: break-word; }
+        .email-list-cc span { word-break: normal; }
+      }
+
+      .comma { color: var(--color-ink-faint); }
+      .comma-to { color: var(--color-ink-soft); margin-right: 0.4rem; }
+      .meta-subject { font-weight: 600; color: var(--color-ink) !important; }
+
+      .letter-wrap { margin-top: 2.25rem; }
+      @media (min-width: 640px) { .letter-wrap { margin-top: 2.75rem; } }
+
+      .letter-sheet {
+        background-color: var(--color-paper);
+        border: 1px solid var(--color-rule);
+        padding: 2rem 1.5rem;
+      }
+
+      @media (min-width: 640px) { .letter-sheet { padding: 3rem 2.5rem; } }
+      @media (min-width: 768px) { .letter-sheet { padding: 3.5rem 3.5rem; } }
+
+      .addressee {
+        font-size: 16px;
+        line-height: 1.75;
+        font-weight: 600;
+        color: var(--color-ink);
+      }
+
+      .letter-subject {
+        margin-top: 1.75rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--color-rule);
+        font-size: 16px;
+        line-height: 1.75;
+        font-weight: 600;
+        color: var(--color-ink);
+      }
+
+      .letter-subject-label { color: var(--color-lapis); }
+
+      .letter-body {
+        margin-top: 1.75rem;
+        font-size: 15.5px;
+        line-height: 1.85;
+        color: var(--color-ink);
+      }
+
+      @media (min-width: 640px) {
+        .addressee, .letter-subject { font-size: 17px; }
+        .letter-body { font-size: 16.5px; }
+      }
+
+      .letter-body > * + * { margin-top: 1.25rem; }
+      .indent-line { padding-left: 1.5rem; margin-top: 0.25rem; }
+      .para-indent { text-indent: 1.5rem; }
+
+      @media (min-width: 640px) {
+        .indent-line { padding-left: 2.5rem; }
+        .para-indent { text-indent: 2.5rem; }
+      }
+
+      .demands-list { margin: 0; padding: 0; }
+      .demands-list li {
+        display: grid;
+        grid-template-columns: 1.75rem 1fr;
+        gap: 0.5rem;
+        align-items: baseline;
+      }
+
+      .demand-num {
+        font-family: var(--font-display);
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--color-lapis);
+        font-variant-numeric: tabular-nums;
+      }
+
+      @media (min-width: 640px) { .demand-num { font-size: 17px; } }
+
+      .closing { padding-top: 1rem; }
+      .closing p + p { margin-top: 0.5rem; }
+
+      /* Inline editable signature block directly below कळावे */
+      .signature { padding-top: 1.75rem; padding-bottom: 1.5rem; }
+      .signature-title { font-weight: 600; color: var(--color-ink); }
+
+      .signature-fields {
+        margin-top: 0.75rem;
+        max-width: 24rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.875rem;
+      }
+
+      .field label {
+        display: block;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--color-ink-muted);
+        margin-bottom: 0.35rem;
+      }
+
+      .required-mark { color: var(--color-error); }
+      .optional-mark { font-weight: 400; }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .field input {
+        width: 100%;
+        min-height: 44px;
+        padding: 0.5rem 0.75rem;
+        background-color: var(--color-input-bg);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        font-size: 15.5px;
+        border: 1px solid var(--color-rule-input);
+        border-radius: 0;
+        transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+      }
+
+      .field input.input-name { font-weight: 500; }
+      .field input.input-phone { font-variant-numeric: tabular-nums; }
+
+      .field input:focus {
+        outline: none;
+        background-color: #ffffff;
+        border-color: var(--color-lapis);
+        box-shadow: 0 0 0 2px var(--color-lapis);
+      }
+
+      .field input.has-error { border-color: var(--color-error); }
+
+      .copy-list {
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--color-rule);
+        font-size: 15px;
+        line-height: 1.85;
+        color: var(--color-ink-body);
+      }
+
+      @media (min-width: 640px) { .copy-list { font-size: 15.5px; } }
+      .copy-list-title { font-weight: 600; color: var(--color-ink); margin-bottom: 0.35rem; }
+      .copy-list li + li { margin-top: 0.25rem; }
+
+      .send-bar {
+        margin-top: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+
+      .feedback {
+        display: none;
+        align-items: flex-start;
+        gap: 0.5rem;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .feedback.show { display: flex; }
+      .feedback-error { color: var(--color-error); font-weight: 500; }
+      .feedback-status { color: var(--color-success); font-size: 14.5px; }
+      .feedback svg { margin-top: 0.2rem; flex-shrink: 0; }
+
+      .site-footer {
+        border-top: 1px solid var(--color-rule);
+        padding-block: 1.75rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        font-size: 13.5px;
+        color: var(--color-ink-muted);
+      }
+
+      @media (min-width: 640px) {
+        .footer-inner {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      .footer-inner a { color: inherit; text-decoration: none; }
+      .footer-inner a:hover {
+        color: var(--color-ink);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">नाशिक पाणी संवर्धन मोहीम</a>
+        <button type="button" id="jump-btn" class="btn-primary btn-top">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14" />
+            <path d="m19 12-7 7-7-7" />
+          </svg>
+          <span class="label-desktop">ईमेल पाठवण्यासाठी खाली जा</span>
+          <span class="label-mobile">ईमेल पाठवा</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="container">
+      <section class="hero" aria-labelledby="campaign-title">
+        <h1 id="campaign-title">
+          पाणी टंचाई व दुष्काळाच्या पार्श्वभूमीवर नाशिकमधील पाण्याचा अपव्यय व जलवाहिन्यांची गळती रोखण्याबाबत निवेदन
+        </h1>
+        <p>
+          खालील अधिकृत निवेदनाचा मसुदा वाचा. &ldquo;कळावे&rdquo; खाली आपले नाव (व ऐच्छिक मोबाईल क्रमांक)
+          टाकून बटनावर क्लिक केल्यास आपल्या ईमेल अ‍ॅपमध्ये सर्व तपशील आपोआप भरले जातील.
+        </p>
+      </section>
+
+      <section id="recipients" class="recipients" aria-label="ईमेल तपशील">
+        <dl>
+          <div class="meta-row">
+            <dt>प्रति <span>(To)</span></dt>
+            <dd class="email-list-to">
+              <strong>divcom.nashik@maharashtra.gov.in</strong><span class="comma-to">,</span><strong>divcomnashik@gmail.com</strong>
+            </dd>
+          </div>
+          <div class="meta-row">
+            <dt>प्रत <span>(CC)</span></dt>
+            <dd class="email-list-cc">
+              <span>divcomnashik@gmail.com<span class="comma" aria-hidden="true">,</span></span>
+              <span>collector.nashik@maharashtra.gov.in<span class="comma" aria-hidden="true">,</span></span>
+              <span>commissionernmc@gmail.com<span class="comma" aria-hidden="true">,</span></span>
+              <span>girishdmahajan@gmail.com<span class="comma" aria-hidden="true">,</span></span>
+              <span>ceozp.nashik@maharashtra.gov.in<span class="comma" aria-hidden="true">,</span></span>
+              <span>ceozpnsk@gmail.com<span class="comma" aria-hidden="true">,</span></span>
+              <span>min.wrd@maharashtra.gov.in<span class="comma" aria-hidden="true">,</span></span>
+              <span>girish-mahajan@mah.gov.in</span>
+            </dd>
+          </div>
+          <div class="meta-row">
+            <dt>विषय <span>(Subject)</span></dt>
+            <dd class="meta-subject">
+              पाणी टंचाई व दुष्काळाच्या पार्श्वभूमीवर शासनाच्या विविध निर्णय व सूचनांनुसार काटकसरीने पाणी वापर करणे आणि नाशिकमधील विकासकामांमध्ये होणारा पाण्याचा अपव्यय व जलवाहिन्यांची गळती रोखण्याबाबत.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <div class="letter-wrap">
+        <form id="campaign-form" novalidate>
+          <article id="letter-content" class="letter-sheet" aria-label="निवेदनाचा मसुदा">
+            <div class="addressee">
+              <p>प्रति,</p>
+              <p>मा.विभागीय आयुक्त सो.,</p>
+              <p>नाशिक विभाग, नाशिक</p>
+            </div>
+
+            <p class="letter-subject">
+              <span class="letter-subject-label">विषय: </span>पाणी टंचाई व दुष्काळाच्या पार्श्वभूमीवर शासनाच्या विविध निर्णय व सूचनांनुसार काटकसरीने पाणी वापर करणे आणि नाशिकमधील विकासकामांमध्ये होणारा पाण्याचा अपव्यय व जलवाहिन्यांची गळती रोखण्याबाबत.
+            </p>
+
+            <div class="letter-body">
+              <div>
+                <p>महोदय,</p>
+                <p class="indent-line">सस्नेह नमस्कार.</p>
+              </div>
+
+              <p class="para-indent">
+                यावर्षी २०२६ मध्ये एल-निनोच्या हवामान परिस्थितीमुळे महाराष्ट्र राज्यात सरासरीपेक्षा कमी पर्जन्यमान झाले आहे. त्यामुळे राज्यात सर्वत्र पाण्याची टंचाई निर्माण झाली असून येणाऱ्या काळात त्याची तीव्रता वाढण्याची शक्यता आहे. तदनुषंगाने राज्य शासनाने संदर्भ क्र. २ अन्वये नाशिक तालुक्यासह ३२५ तालुक्यात दुष्काळ जाहीर केला आहे. एल-निनोचा प्रभाव पुढील वर्षापर्यंत राहणार असल्याने राज्यातील उपलब्ध जलसाठ्याचे काटकसरीने व अत्यंत नियोजनबद्ध पद्धतीने व्यवस्थापन करणे आवश्यक आहे. त्या अनुषंगाने राज्य शासनाने वेळोवेळी पाणी वापराबाबत निर्देश दिले आहेत.
+              </p>
+
+              <p class="para-indent">
+                सद्यस्थितीत पाणी टंचाई च्या अनुषंगाने नाशिक महानगरपालिका, इतर शासकीय यंत्रणा व स्थानिक स्वराज्य संस्था यांना विनंती आहे की शासन निर्देशांच्या अधीन राहून त्यांनी आपापल्या माध्यमातून केल्या जाणाऱ्या पाणी वापराबाबत काटकसरीने नियोजन करावे. तरी महाराष्ट्र शासनाच्या शासन निर्णयांची आणि टंचाई कृती आराखड्याची प्रभावी अंमलबजावणी करण्यासाठी खालील तातडीच्या उपाययोजना कराव्यात, ही नम्र विनंती:
+              </p>
+
+              <ol class="demands-list">
+                <li>
+                  <span class="demand-num" aria-hidden="true">१.</span>
+                  <p>महानगरपालिका व इतर स्थानिक स्वराज्य संस्थांना मलनिस्सारण केंद्रे पूर्ण क्षमतेने चालविण्याचे निर्देश देण्यात यावेत. बांधकाम व रस्ते बांधणी, बागकाम, धुलाई या प्रयोजनांकरिता नाशिक महानगरपालिका व तत्सम यंत्रणांनी त्यांच्या मलनिस्सारण केंद्र व औद्योगिक सांडपाणी पुनर्प्रक्रिया केंद्र यातून प्रक्रिया केलेले पाणी उपलब्ध करून द्यावे.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">२.</span>
+                  <p>मा. पालकमंत्री यांच्या अध्यक्षतेखाली नेमण्यात आलेल्या सनियंत्रण समितीने पाणी वापराचा आढावा घेऊन नाशिक शहर व परिघातील बोरवेल, विहिरी गरजेनुसार अधिग्रहीत कराव्यात जेणेकरून भूजलाचा अमर्याद वापर रोखला जाईल.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">३.</span>
+                  <p><strong>पिण्याच्या पाण्याचे आरक्षण:</strong> ३१ ऑगस्ट २०२७ पर्यंतचे सूक्ष्म नियोजन करून पिण्याच्या पाण्याला सर्वोच्च प्राधान्य द्यावे आणि अनधिकृत नळजोडण्या व वाहन वॉशिंग सेंटरवर कारवाई करावी.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">४.</span>
+                  <p><strong>कंत्राटदारांना स्पष्ट सूचना:</strong> विकासकामे करणाऱ्या सर्व कंत्राटदारांना पिण्याचे, बोअरवेलचे अथवा विहिरीचे पाणी वापरण्यास सक्त मनाई करावी व त्यांना एसटीपीचे प्रक्रिया केलेले पाणी वापरणे सक्तीचे करावे.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">५.</span>
+                  <p><strong>समन्वय व दंड आकारणी:</strong> खोदकाम करणाऱ्या सर्व विभागांमध्ये समन्वय ठेवावा. निष्काळजीपणामुळे जलवाहिनी फुटल्यास संबंधित कंत्राटदारावर तात्काळ मोठा दंड आकारून वाया गेलेल्या पाण्याची व दुरुस्तीची रक्कम वसूल करावी.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">६.</span>
+                  <p><strong>जलवाहिन्यांची तात्काळ दुरुस्ती:</strong> शहरात व परिसरात सुरू असलेली पाणी गळती युद्धपातळीवर थांबवण्यासाठी स्वतंत्र पथक नेमावे.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">७.</span>
+                  <p><strong>कर्मचाऱ्यांवर जबाबदारी निश्चित करणे:</strong> संदर्भीय शासन निर्णयान्वये दिलेल्या निर्देशानुसार दुष्काळ व टंचाई निवारणाच्या कर्तव्यात कसूर हलगर्जीपणा, शासन निर्देशांचे उल्लंघन किंवा अनावश्यक विलंब करणाऱ्या कर्मचारी व अधिकाऱ्यांवर सेवा नियमानुसार तातडीने कारवाई करण्यात यावी.</p>
+                </li>
+                <li>
+                  <span class="demand-num" aria-hidden="true">८.</span>
+                  <p><strong>नव्याने सिमेंटच्या रस्त्यांच्या बांधणीचे काम ३१ ऑगस्ट २०२७ पर्यंत सुरू न करणे:</strong> पाणीटंचाई लक्षात घेता सद्यस्थितीत नव्याने सिमेंटच्या रस्ते बांधणीचे कुठलेही काम सुरू करण्यात येवू नये. सुरू असलेल्या निविदा प्रक्रिया तत्काळ थांबवाव्यात, कार्यादेश देण्यात आलेले परंतु प्रत्यक्षात सुरू न झालेले अथवा भौतिक प्रगती २५% टक्के वा त्यापेक्षा कमी असलेली कामे ३१ ऑगस्ट २०२७ पर्यंत स्थगित करावीत अथवा अत्यावश्यक असल्यास सुधारित करून डांबरी रस्तेकामाची तरतूद करण्यात यावी.</p>
+                </li>
+              </ol>
+
+              <div class="closing">
+                <p class="para-indent">
+                  दुष्काळाच्या या कठीण काळात पाण्याचा प्रत्येक थेंब वाचवणे ही प्रशासन आणि नागरिक म्हणून आपली सर्वांची जबाबदारी आहे. तरी प्रशासनाने या गंभीर प्रकारांची दखल घेऊन तातडीने कठोर पावले उचलावीत, ही विनंती.
+                </p>
+                <p class="para-indent">धन्यवाद.</p>
+              </div>
+
+              <div id="signature-section" class="signature">
+                <p class="signature-title">कळावे</p>
+
+                <div class="signature-fields">
+                  <div class="field">
+                    <label for="citizen-name">
+                      आपले नाव टाका <span class="required-mark" aria-hidden="true">*</span><span class="sr-only"> (आवश्यक)</span>
+                    </label>
+                    <input
+                      id="citizen-name"
+                      name="name"
+                      type="text"
+                      required
+                      autocomplete="name"
+                      class="input-name"
+                      aria-invalid="false"
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="citizen-phone">
+                      मोबाईल क्रमांक <span class="optional-mark">(ऐच्छिक)</span>
+                    </label>
+                    <input
+                      id="citizen-phone"
+                      name="phone"
+                      type="tel"
+                      autocomplete="tel"
+                      class="input-phone"
+                    />
+                  </div>
+
+                  <div id="name-error" class="feedback feedback-error" role="alert">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" />
+                      <line x1="12" x2="12" y1="8" y2="12" />
+                      <line x1="12" x2="12.01" y1="16" y2="16" />
+                    </svg>
+                    <span>कृपया ईमेल पाठवण्यापूर्वी आपले नाव टाका.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div id="copy-list" class="copy-list">
+                <p class="copy-list-title">प्रत:-</p>
+                <ul>
+                  <li>१) मा. पालकमंत्री, नाशिक जिल्हा</li>
+                  <li>२) जिल्हाधिकारी, नाशिक</li>
+                  <li>३) आयुक्त, नाशिक महानगरपालिका, नाशिक</li>
+                  <li>४) महानगर आयुक्त, नाशिक महानगर प्रदेश विकास प्राधिकरण, नाशिक</li>
+                  <li>५) मुख्य कार्यकारी अधिकारी, जिल्हा परिषद, नाशिक</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <div id="send-section" class="send-bar">
+            <button type="submit" class="btn-primary btn-submit">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>ईमेल अ‍ॅप उघडा व पाठवा</span>
+            </button>
+
+            <p id="opened-status" class="feedback feedback-status" role="status">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              <span>आपले ईमेल अ‍ॅप उघडण्यात आले आहे.</span>
+            </p>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="mailto:citizenimpactlab@gmail.com">citizenimpactlab@gmail.com</a>
+        <p>Citizen Impact Lab</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var MAIL_TO = [
+          'divcom.nashik@maharashtra.gov.in',
+          'divcomnashik@gmail.com'
+        ];
+
+        var MAIL_CC = [
+          'divcomnashik@gmail.com',
+          'collector.nashik@maharashtra.gov.in',
+          'commissionernmc@gmail.com',
+          'girishdmahajan@gmail.com',
+          'ceozp.nashik@maharashtra.gov.in',
+          'ceozpnsk@gmail.com',
+          'min.wrd@maharashtra.gov.in',
+          'girish-mahajan@mah.gov.in'
+        ];
+
+        var MAIL_BCC = ['citizenimpactlab@gmail.com'];
+
+        var EMAIL_SUBJECT =
+          'पाणी टंचाई व दुष्काळाच्या पार्श्वभूमीवर शासनाच्या विविध निर्णय व सूचनांनुसार काटकसरीने पाणी वापर करणे आणि नाशिकमधील विकासकामांमध्ये होणारा पाण्याचा अपव्यय व जलवाहिन्यांची गळती रोखण्याबाबत.';
+
+        var DEMANDS = [
+          '• महानगरपालिका व इतर स्थानिक स्वराज्य संस्थांना मलनिस्सारण केंद्रे पूर्ण क्षमतेने चालविण्याचे निर्देश देण्यात यावेत. बांधकाम व रस्ते बांधणी, बागकाम, धुलाई या प्रयोजनांकरिता नाशिक महानगरपालिका व तत्सम यंत्रणांनी त्यांच्या मलनिस्सारण केंद्र व औद्योगिक सांडपाणी पुनर्प्रक्रिया केंद्र यातून प्रक्रिया केलेले पाणी उपलब्ध करून द्यावे.',
+          '• मा. पालकमंत्री यांच्या अध्यक्षतेखाली नेमण्यात आलेल्या सनियंत्रण समितीने पाणी वापराचा आढावा घेऊन नाशिक शहर व परिघातील बोरवेल, विहिरी गरजेनुसार अधिग्रहीत कराव्यात जेणेकरून भूजलाचा अमर्याद वापर रोखला जाईल.',
+          '• पिण्याच्या पाण्याचे आरक्षण: ३१ ऑगस्ट २०२७ पर्यंतचे सूक्ष्म नियोजन करून पिण्याच्या पाण्याला सर्वोच्च प्राधान्य द्यावे आणि अनधिकृत नळजोडण्या व वाहन वॉशिंग सेंटरवर कारवाई करावी.',
+          '• कंत्राटदारांना स्पष्ट सूचना: विकासकामे करणाऱ्या सर्व कंत्राटदारांना पिण्याचे, बोअरवेलचे अथवा विहिरीचे पाणी वापरण्यास सक्त मनाई करावी व त्यांना एसटीपीचे प्रक्रिया केलेले पाणी वापरणे सक्तीचे करावे.',
+          '• समन्वय व दंड आकारणी: खोदकाम करणाऱ्या सर्व विभागांमध्ये समन्वय ठेवावा. निष्काळजीपणामुळे जलवाहिनी फुटल्यास संबंधित कंत्राटदारावर तात्काळ मोठा दंड आकारून वाया गेलेल्या पाण्याची व दुरुस्तीची रक्कम वसूल करावी.',
+          '• जलवाहिन्यांची तात्काळ दुरुस्ती: शहरात व परिसरात सुरू असलेली पाणी गळती युद्धपातळीवर थांबवण्यासाठी स्वतंत्र पथक नेमावे.',
+          '• कर्मचाऱ्यांवर जबाबदारी निश्चित करणे: संदर्भीय शासन निर्णयान्वये दिलेल्या निर्देशानुसार दुष्काळ व टंचाई निवारणाच्या कर्तव्यात कसूर हलगर्जीपणा, शासन निर्देशांचे उल्लंघन किंवा अनावश्यक विलंब करणाऱ्या कर्मचारी व अधिकाऱ्यांवर सेवा नियमानुसार तातडीने कारवाई करण्यात यावी.',
+          '• नव्याने सिमेंटच्या रस्त्यांच्या बांधणीचे काम ३१ ऑगस्ट २०२७ पर्यंत सुरू न करणे: पाणीटंचाई लक्षात घेता सद्यस्थितीत नव्याने सिमेंटच्या रस्ते बांधणीचे कुठलेही काम सुरू करण्यात येवू नये. सुरू असलेल्या निविदा प्रक्रिया तत्काळ थांबवाव्यात, कार्यादेश देण्यात आलेले परंतु प्रत्यक्षात सुरू न झालेले अथवा भौतिक प्रगती २५% टक्के वा त्यापेक्षा कमी असलेली कामे ३१ ऑगस्ट २०२७ पर्यंत स्थगित करावीत अथवा अत्यावश्यक असल्यास सुधारित करून डांबरी रस्तेकामाची तरतूद करण्यात यावी.'
+        ];
+
+        var COPY_RECIPIENTS = [
+          '१) मा. पालकमंत्री, नाशिक जिल्हा',
+          '२) जिल्हाधिकारी, नाशिक',
+          '३) आयुक्त, नाशिक महानगरपालिका, नाशिक',
+          '४) महानगर आयुक्त, नाशिक महानगर प्रदेश विकास प्राधिकरण, नाशिक',
+          '५) मुख्य कार्यकारी अधिकारी, जिल्हा परिषद, नाशिक'
+        ];
+
+        var jumpBtn = document.getElementById('jump-btn');
+        var signatureSection = document.getElementById('signature-section');
+        var form = document.getElementById('campaign-form');
+        var nameInput = document.getElementById('citizen-name');
+        var phoneInput = document.getElementById('citizen-phone');
+        var nameError = document.getElementById('name-error');
+        var openedStatus = document.getElementById('opened-status');
+
+        function buildEmailBody(name, phone) {
+          var signatureLines = ['कळावे', name];
+          if (phone) {
+            signatureLines.push(phone);
+          }
+
+          return [
+            'प्रति,\r\nमा.विभागीय आयुक्त सो.,\r\nनाशिक विभाग, नाशिक',
+            '',
+            'विषय: ' + EMAIL_SUBJECT,
+            '',
+            'महोदय,',
+            'सस्नेह नमस्कार.',
+            '',
+            'यावर्षी २०२६ मध्ये एल-निनोच्या हवामान परिस्थितीमुळे महाराष्ट्र राज्यात सरासरीपेक्षा कमी पर्जन्यमान झाले आहे. त्यामुळे राज्यात सर्वत्र पाण्याची टंचाई निर्माण झाली असून येणाऱ्या काळात त्याची तीव्रता वाढण्याची शक्यता आहे. तदनुषंगाने राज्य शासनाने संदर्भ क्र. २ अन्वये नाशिक तालुक्यासह ३२५ तालुक्यात दुष्काळ जाहीर केला आहे. एल-निनोचा प्रभाव पुढील वर्षापर्यंत राहणार असल्याने राज्यातील उपलब्ध जलसाठ्याचे काटकसरीने व अत्यंत नियोजनबद्ध पद्धतीने व्यवस्थापन करणे आवश्यक आहे. त्या अनुषंगाने राज्य शासनाने वेळोवेळी पाणी वापराबाबत निर्देश दिले आहेत.',
+            '',
+            'सद्यस्थितीत पाणी टंचाई च्या अनुषंगाने नाशिक महानगरपालिका, इतर शासकीय यंत्रणा व स्थानिक स्वराज्य संस्था यांना विनंती आहे की शासन निर्देशांच्या अधीन राहून त्यांनी आपापल्या माध्यमातून केल्या जाणाऱ्या पाणी वापराबाबत काटकसरीने नियोजन करावे. तरी महाराष्ट्र शासनाच्या शासन निर्णयांची आणि टंचाई कृती आराखड्याची प्रभावी अंमलबजावणी करण्यासाठी खालील तातडीच्या उपाययोजना कराव्यात, ही नम्र विनंती:',
+            '',
+            DEMANDS.join('\r\n'),
+            '',
+            'दुष्काळाच्या या कठीण काळात पाण्याचा प्रत्येक थेंब वाचवणे ही प्रशासन आणि नागरिक म्हणून आपली सर्वांची जबाबदारी आहे. तरी प्रशासनाने या गंभीर प्रकारांची दखल घेऊन तातडीने कठोर पावले उचलावीत, ही विनंती.',
+            '',
+            'धन्यवाद.',
+            '',
+            signatureLines.join('\r\n'),
+            '',
+            'प्रत:-',
+            COPY_RECIPIENTS.join('\r\n')
+          ].join('\r\n');
+        }
+
+        jumpBtn.addEventListener('click', function () {
+          signatureSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          window.setTimeout(function () {
+            nameInput.focus({ preventScroll: true });
+          }, 450);
+        });
+
+        nameInput.addEventListener('input', function () {
+          if (nameInput.value.trim()) {
+            nameError.classList.remove('show');
+            nameInput.classList.remove('has-error');
+            nameInput.setAttribute('aria-invalid', 'false');
+            nameInput.removeAttribute('aria-describedby');
+          }
+          openedStatus.classList.remove('show');
+        });
+
+        phoneInput.addEventListener('input', function () {
+          openedStatus.classList.remove('show');
+        });
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          var trimmedName = nameInput.value.trim();
+          var trimmedPhone = phoneInput.value.trim();
+
+          if (!trimmedName) {
+            nameError.classList.add('show');
+            nameInput.classList.add('has-error');
+            nameInput.setAttribute('aria-invalid', 'true');
+            nameInput.setAttribute('aria-describedby', 'name-error');
+            openedStatus.classList.remove('show');
+            nameInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            nameInput.focus({ preventScroll: true });
+            return;
+          }
+
+          nameError.classList.remove('show');
+          nameInput.classList.remove('has-error');
+          nameInput.setAttribute('aria-invalid', 'false');
+          nameInput.removeAttribute('aria-describedby');
+          openedStatus.classList.add('show');
+
+          var mailtoUrl =
+            'mailto:' +
+            MAIL_TO.join(',') +
+            '?cc=' +
+            MAIL_CC.join(',') +
+            '&bcc=' +
+            MAIL_BCC.join(',') +
+            '&subject=' +
+            encodeURIComponent(EMAIL_SUBJECT) +
+            '&body=' +
+            encodeURIComponent(buildEmailBody(trimmedName, trimmedPhone));
+
+          var link = document.createElement('a');
+          link.href = mailtoUrl;
+          link.style.display = 'none';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        });
+      })();
+    </script>
+  </body>
+</html>
